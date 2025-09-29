@@ -1,0 +1,9 @@
+.hero {
+	background: #f5f5f5;
+	padding: 2rem 1rem;
+	text-align: center;
+	margin-bottom: 2rem;
+}
+.hero h2 {
+	margin-bottom: 0.5rem;
+}

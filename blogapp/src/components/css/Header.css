@@ -1,0 +1,22 @@
+.header {
+	background: #282c34;
+	color: #fff;
+	padding: 1rem 0.5rem;
+	text-align: center;
+}
+.nav-list {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap: 1.5rem;
+	padding: 0;
+	margin: 0.5rem 0 0 0;
+}
+.nav-list li a, .nav-list li .active {
+	color: #fff;
+	text-decoration: none;
+	font-weight: 500;
+}
+.nav-list li .active {
+	border-bottom: 2px solid #61dafb;
+}
